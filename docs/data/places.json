@@ -963,6 +963,26 @@
     }
   },
   {
+    "brand": "SEA LIFE 코엑스/부산 아쿠아리움",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "입장권 40% 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "입장권 40% 할인"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
     "brand": "SK국제전화 00700",
     "category_group": "",
     "benefits": {
@@ -1182,6 +1202,26 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%까지)"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
+    "brand": "T deal",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "T day 특가 우리집 장보기템 끝장세일",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "T day 특가 우리집 장보기템 끝장세일"
           }
         ]
       },
@@ -4496,6 +4536,18 @@
     "brand": "모던하우스",
     "category_group": "생활/편의",
     "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "장바구니 20% 할인+상품 30% 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "장바구니 20% 할인+상품 30% 할인"
+          }
+        ]
+      },
       "LGU": {
         "category": "상시혜택",
         "tier": "VVIP/VIP/우수",
@@ -4519,8 +4571,7 @@
             "summary": "상품 20% 할인 쿠폰 1매 (가구/기할인/디즈니 제외)＋장바구니 10% 할인 쿠폰 1매 (3만원 이상 구매 시, 최대 1만원 할인)"
           }
         ]
-      },
-      "SKT": null
+      }
     }
   },
   {
@@ -5243,6 +5294,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "모든 상품 10% 할인(최대 2만 원 할인)"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "아이스크림 1+1"
           }
         ]
       },
@@ -5547,6 +5603,26 @@
         ]
       },
       "SKT": null,
+      "LGU": null
+    }
+  },
+  {
+    "brand": "비발디파크",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "리프트/스노위랜드 최대 40% 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "리프트/스노위랜드 최대 40% 할인"
+          }
+        ]
+      },
+      "KT": null,
       "LGU": null
     }
   },
@@ -6672,6 +6748,26 @@
     }
   },
   {
+    "brand": "스플라스 리솜",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "스파&amp;워터파크 종일권 40%할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "스파&amp;워터파크 종일권 40%할인"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
     "brand": "스피드메이트",
     "category_group": "생활/편의",
     "benefits": {
@@ -7236,6 +7332,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "① 모든 제품 10% 할인(3만 원 이상 구매 시 최대 5만 원 할인) ② 리필 제품 15% 할인(1만 원 이상 구매 시 최대 1만 원 할인)"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "최대 25,000원 할인"
           }
         ]
       },
@@ -8468,6 +8569,26 @@
     }
   },
   {
+    "brand": "요기요x노모어피자",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "10,000원 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "10,000원 할인"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
     "brand": "우파루 오딧세이",
     "category_group": "문화/여가",
     "benefits": {
@@ -9662,6 +9783,26 @@
     }
   },
   {
+    "brand": "중앙일보",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "더중앙플러스 2개월 무료 이용권",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "더중앙플러스 2개월 무료 이용권"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
     "brand": "지니 (genie)",
     "category_group": "",
     "benefits": {
@@ -9793,6 +9934,26 @@
         ]
       },
       "SKT": null,
+      "LGU": null
+    }
+  },
+  {
+    "brand": "착한소비×교아당",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "50% 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "50% 할인"
+          }
+        ]
+      },
+      "KT": null,
       "LGU": null
     }
   },
@@ -10407,12 +10568,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "[이벤트 혜택] 전 세계 전 상품 10% 할인(최대 5만원)",
+        "summary": "호텔 7%, 교통 4%, 액티비티/티켓 5% 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "[이벤트 혜택] 전 세계 전 상품 10% 할인(최대 5만원)"
+            "summary": "호텔 7%, 교통 4%, 액티비티/티켓 5% 할인"
           }
         ]
       },
@@ -10697,10 +10858,15 @@
     "category_group": "",
     "benefits": {
       "SKT": {
-        "category": "VIP특화혜택",
-        "tier": "VIP",
-        "summary": "7,000원 할인 15,000원 이상 구매 시 사용 가능",
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "10,000원 이상 구매 시 35% 할인",
         "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "10,000원 이상 구매 시 35% 할인"
+          },
           {
             "category": "VIP특화혜택",
             "tier": "VIP",
@@ -11057,6 +11223,26 @@
         ]
       },
       "SKT": null
+    }
+  },
+  {
+    "brand": "파라다이스 스파 도고",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "스파 주중/주말 입장료 50% 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "스파 주중/주말 입장료 50% 할인"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
     }
   },
   {
