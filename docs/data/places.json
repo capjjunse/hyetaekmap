@@ -5363,13 +5363,13 @@
           },
           {
             "category": "월간혜택",
-            "tier": "전체",
-            "summary": "아이스크림 1+1"
+            "tier": "VIP Only 찬스",
+            "summary": "아메리카노(R) 1잔 1,000원에 드림"
           },
           {
             "category": "월간혜택",
-            "tier": "VIP Only 찬스",
-            "summary": "아메리카노(R) 1잔 1,000원에 드림"
+            "tier": "전체",
+            "summary": "아이스크림 1+1"
           }
         ]
       },
@@ -11955,11 +11955,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "5,000원 할인(3만 원 이상 구매 시)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "(VIP PICK 횟수 미차감) 8,000원 할인 30,000원 이상 구매 시 사용 가능"
           }
         ]
       },
