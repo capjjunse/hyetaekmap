@@ -3046,6 +3046,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 10P 단위)"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "방문 포장 50% 할인/적립"
           }
         ]
       },
@@ -3333,6 +3338,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 10P 단위)"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "1,000원당 300원 할인 또는 300P 적립"
           }
         ]
       },
@@ -3497,6 +3507,11 @@
             "category": "월간혜택",
             "tier": "VIP Only 찬스",
             "summary": "새해 다이어리 4종 세트 추첨 이벤트"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "롯데시네마 영화관람권 2장 추첨 이벤트"
           }
         ]
       },
