@@ -3500,18 +3500,18 @@
     "benefits": {
       "SKT": {
         "category": "월간혜택",
-        "tier": "전체",
-        "summary": "롯데시네마 영화관람권 2장 추첨 이벤트",
+        "tier": "VIP Only 찬스",
+        "summary": "새해 다이어리 4종 세트 추첨 이벤트",
         "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "롯데시네마 영화관람권 2장 추첨 이벤트"
-          },
           {
             "category": "월간혜택",
             "tier": "VIP Only 찬스",
             "summary": "새해 다이어리 4종 세트 추첨 이벤트"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "롯데시네마 영화관람권 2장 추첨 이벤트"
           }
         ]
       },
@@ -7601,6 +7601,18 @@
     "brand": "아이디어스",
     "category_group": "",
     "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "5,000원 할인+멤버십 연간 이용권 제공",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "5,000원 할인+멤버십 연간 이용권 제공"
+          }
+        ]
+      },
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
@@ -7613,7 +7625,6 @@
           }
         ]
       },
-      "SKT": null,
       "LGU": null
     }
   },
@@ -8340,6 +8351,26 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "호텔 7%, 투어 10%, 렌터카 10% 상시 할인"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
+    "brand": "역전우동",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "꼬치어묵우동 3,500원에 드림",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "꼬치어묵우동 3,500원에 드림"
           }
         ]
       },
@@ -11639,6 +11670,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용 가능(100%, 10P 단위)"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "10,000원 이상 구매 시 40% 할인"
           }
         ]
       },
@@ -12616,6 +12652,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "모든 제품 20% 할인"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "최대 30,000원 할인"
           }
         ]
       },
