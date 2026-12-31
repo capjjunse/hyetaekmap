@@ -2188,26 +2188,6 @@
     }
   },
   {
-    "brand": "기프티쇼",
-    "category_group": "",
-    "benefits": {
-      "KT": {
-        "category": "상시혜택",
-        "tier": "전등급",
-        "summary": "구매실적 상관없이 VIP등급업(~5% 기프티쇼 차감 할인, 알파쇼핑 할인쿠폰 등 제공)",
-        "all": [
-          {
-            "category": "상시혜택",
-            "tier": "전등급",
-            "summary": "구매실적 상관없이 VIP등급업(~5% 기프티쇼 차감 할인, 알파쇼핑 할인쿠폰 등 제공)"
-          }
-        ]
-      },
-      "SKT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "기프티콘",
     "category_group": "",
     "benefits": {
@@ -2794,41 +2774,6 @@
           }
         ]
       },
-      "LGU": null
-    }
-  },
-  {
-    "brand": "더벤티",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "상시혜택",
-        "tier": "VIP/GOLD/SILVER",
-        "summary": "10% 할인",
-        "all": [
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER",
-            "summary": "10% 할인"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER/LITE",
-            "summary": "포인트 사용 가능(100%)"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER",
-            "summary": "10% 적립"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER/LITE",
-            "summary": "포인트 사용 가능(100%)"
-          }
-        ]
-      },
-      "KT": null,
       "LGU": null
     }
   },
