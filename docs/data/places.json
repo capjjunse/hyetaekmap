@@ -27,16 +27,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 1P 단위)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "기획전 최대 50% 할인/적립"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "5,000원 할인 쿠폰 단일 상품 20,000원 이상 구매 시 사용 가능"
           }
         ]
       },
@@ -51,17 +41,17 @@
       "SKT": {
         "category": "상시혜택",
         "tier": "VIP/GOLD/SILVER",
-        "summary": "혜택 1: 장례 서비스 사전 예약 시 \"이별 준비 키트\" 제공 혜택 2: 장례 서비스 이용 시 10% 할인 혜택 3: 봉안당 10% 할인",
+        "summary": "혜택 1: 장례 서비스 이용 시 10% 할인 혜택 2: 봉안당 10% 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
-            "summary": "혜택 1: 장례 서비스 사전 예약 시 \"이별 준비 키트\" 제공 혜택 2: 장례 서비스 이용 시 10% 할인 혜택 3: 봉안당 10% 할인"
+            "summary": "혜택 1: 장례 서비스 이용 시 10% 할인 혜택 2: 봉안당 10% 할인"
           },
           {
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
-            "summary": "혜택 1: 장례 서비스 사전 예약 시 \"이별 준비 키트\" 제공 혜택 2: 장례 서비스 이용 시 10% 할인 혜택 3: 봉안당 10% 할인"
+            "summary": "혜택 1: 장례 서비스 이용 시 10% 할인 혜택 2: 봉안당 10% 할인"
           }
         ]
       },
@@ -277,46 +267,6 @@
     }
   },
   {
-    "brand": "CJ더마켓",
-    "category_group": "",
-    "benefits": {
-      "KT": {
-        "category": "상시혜택",
-        "tier": "전등급",
-        "summary": "[상시] 35% 할인 쿠폰",
-        "all": [
-          {
-            "category": "상시혜택",
-            "tier": "전등급",
-            "summary": "[상시] 35% 할인 쿠폰"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VVIP",
-            "summary": "[V/VIP 초이스] 45% 할인 쿠폰＋적립금 5천원"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP",
-            "summary": "[V/VIP 초이스] 45% 할인 쿠폰＋적립금 5천원"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VVIP",
-            "summary": "45% 할인＋적립금 5,000점"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "45% 할인＋적립금 5,000점"
-          }
-        ]
-      },
-      "SKT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "CU",
     "category_group": "",
     "benefits": {
@@ -483,19 +433,8 @@
           }
         ]
       },
-      "KT": {
-        "category": "상시혜택",
-        "tier": "전등급",
-        "summary": "[상시혜택]3천원 할인(5만원 이상 구매 시) [생일혜택] 5천원 할인",
-        "all": [
-          {
-            "category": "상시혜택",
-            "tier": "전등급",
-            "summary": "[상시혜택]3천원 할인(5만원 이상 구매 시) [생일혜택] 5천원 할인"
-          }
-        ]
-      },
-      "SKT": null
+      "SKT": null,
+      "KT": null
     }
   },
   {
@@ -627,12 +566,32 @@
       "SKT": {
         "category": "VIP특화혜택",
         "tier": "VIP",
-        "summary": "(VIP PICK 횟수 미차감) 10,000원 할인 50,000원 이상 구매 시 사용 가능",
+        "summary": "(VIP PICK 횟수 미차감) 20% 할인 30,000원 이상 구매 시 사용 가능",
         "all": [
           {
             "category": "VIP특화혜택",
             "tier": "VIP",
-            "summary": "(VIP PICK 횟수 미차감) 10,000원 할인 50,000원 이상 구매 시 사용 가능"
+            "summary": "(VIP PICK 횟수 미차감) 20% 할인 30,000원 이상 구매 시 사용 가능"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
+    "brand": "KFC",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "VIP 찬스",
+        "summary": "징거 단품 30% 할인, 4,100원에 드림",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "VIP 찬스",
+            "summary": "징거 단품 30% 할인, 4,100원에 드림"
           }
         ]
       },
@@ -824,30 +783,19 @@
     "brand": "MOVV",
     "category_group": "",
     "benefits": {
-      "SKT": {
-        "category": "VIP특화혜택",
-        "tier": "VIP",
-        "summary": "(VIP PICK 횟수 미차감) 인천공항 프라이빗 밴 특가+왕복편 10% 할인",
-        "all": [
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "(VIP PICK 횟수 미차감) 인천공항 프라이빗 밴 특가+왕복편 10% 할인"
-          }
-        ]
-      },
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "KTX결합상품 최대 18%할인(15%할인＋KT멤버십 3% 추가 할인) / 인천공항 프라이빗밴 서울 전지역 99,000원 특가",
+        "summary": "KTX결합상품 최대 18%할인(15%할인 KT멤버십 3% 추가 할인) / 인천공항 프라이빗밴 서울 전지역 99,000원, 김포공항 서울 전지역 89,000원 특가",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "KTX결합상품 최대 18%할인(15%할인＋KT멤버십 3% 추가 할인) / 인천공항 프라이빗밴 서울 전지역 99,000원 특가"
+            "summary": "KTX결합상품 최대 18%할인(15%할인 KT멤버십 3% 추가 할인) / 인천공항 프라이빗밴 서울 전지역 99,000원, 김포공항 서울 전지역 89,000원 특가"
           }
         ]
       },
+      "SKT": null,
       "LGU": null
     }
   },
@@ -955,26 +903,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "주중 25% 할인 (본인 및 동반 1인)"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
-    "brand": "SEA LIFE 코엑스/부산 아쿠아리움",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "입장권 40% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "입장권 40% 할인"
           }
         ]
       },
@@ -1202,26 +1130,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%까지)"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
-    "brand": "T deal",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "T day 특가 우리집 장보기템 끝장세일",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "T day 특가 우리집 장보기템 끝장세일"
           }
         ]
       },
@@ -1492,11 +1400,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 10P 단위)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "VIP 찬스",
-            "summary": "20% 할인/적립"
           }
         ]
       },
@@ -1934,26 +1837,6 @@
     }
   },
   {
-    "brand": "공항 스카이허브 라운지",
-    "category_group": "",
-    "benefits": {
-      "KT": {
-        "category": "상시혜택",
-        "tier": "전등급",
-        "summary": "30% 할인",
-        "all": [
-          {
-            "category": "상시혜택",
-            "tier": "전등급",
-            "summary": "30% 할인"
-          }
-        ]
-      },
-      "SKT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "공항라운지 (더 라운지)",
     "category_group": "",
     "benefits": {
@@ -2153,6 +2036,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "5만 원 이상 구매 시 1만 원 할인"
+          },
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "50,000원 이상 구매 시 20,000원 할인"
           }
         ]
       },
@@ -2223,54 +2111,14 @@
     }
   },
   {
-    "brand": "김캐디",
-    "category_group": "",
-    "benefits": {
-      "KT": {
-        "category": "상시혜택",
-        "tier": "VVIP",
-        "summary": "[V/VIP초이스]김캐디 스크린골프 5,000원 할인 (3만원 결제조건)",
-        "all": [
-          {
-            "category": "상시혜택",
-            "tier": "VVIP",
-            "summary": "[V/VIP초이스]김캐디 스크린골프 5,000원 할인 (3만원 결제조건)"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP",
-            "summary": "[V/VIP초이스]김캐디 스크린골프 5,000원 할인 (3만원 결제조건)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VVIP",
-            "summary": "스크린골프 5천원 할인(3만원 이상 결제 시)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "스크린골프 5천원 할인(3만원 이상 결제 시)"
-          }
-        ]
-      },
-      "SKT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "꾸까",
     "category_group": "",
     "benefits": {
       "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "최대 40% 할인",
+        "category": "VIP특화혜택",
+        "tier": "VIP",
+        "summary": "(VIP PICK 횟수 미차감) VIP PICK 전용 상품(꽃다발/센트) 50% 할인",
         "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "최대 40% 할인"
-          },
           {
             "category": "VIP특화혜택",
             "tier": "VIP",
@@ -2280,38 +2128,23 @@
       },
       "KT": {
         "category": "상시혜택",
-        "tier": "VVIP",
-        "summary": "[VVIP생일] 생일 무료 꽃다발 or 슈가캔들 더블패키지 무료 (택1) [VVIP 초이스] 꽃다발(M) 또는 꾸까 센트 슈가캔들 에코 패키지 무료(택1) [상시] 10% 할인 쿠폰",
+        "tier": "전등급",
+        "summary": "[상시] 10% 할인 쿠폰",
         "all": [
           {
             "category": "상시혜택",
+            "tier": "전등급",
+            "summary": "[상시] 10% 할인 쿠폰"
+          },
+          {
+            "category": "상시혜택",
             "tier": "VVIP",
-            "summary": "[VVIP생일] 생일 무료 꽃다발 or 슈가캔들 더블패키지 무료 (택1) [VVIP 초이스] 꽃다발(M) 또는 꾸까 센트 슈가캔들 에코 패키지 무료(택1) [상시] 10% 할인 쿠폰"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP",
-            "summary": "10% 할인 쿠폰"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "GOLD",
-            "summary": "10% 할인 쿠폰"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "일반",
-            "summary": "10% 할인 쿠폰"
+            "summary": "[VVIP생일] 생일 무료 꽃다발(M 사이즈) or 슈가캔들 애코팩 무료 (택1)"
           },
           {
             "category": "VIP특화혜택",
             "tier": "VVIP",
-            "summary": "생일 무료 꽃다발 or 슈가캔들 더블패키지 무료 (택1)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VVIP",
-            "summary": "꽃다발(M) 또는 꾸까 센트 슈가캔들 에코 패키지 무료(택1)"
+            "summary": "생일 꽃다발(M) 무료 or 슈카캔들 에코팩 세트 무료(택1)"
           }
         ]
       },
@@ -2452,18 +2285,6 @@
     "brand": "노브랜드",
     "category_group": "",
     "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "VIP Only 찬스",
-        "summary": "40,000원 이상 구매 시 20% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "VIP Only 찬스",
-            "summary": "40,000원 이상 구매 시 20% 할인"
-          }
-        ]
-      },
       "LGU": {
         "category": "월간혜택",
         "tier": "전체",
@@ -2476,6 +2297,7 @@
           }
         ]
       },
+      "SKT": null,
       "KT": null
     }
   },
@@ -2646,38 +2468,13 @@
     "benefits": {
       "KT": {
         "category": "상시혜택",
-        "tier": "VVIP",
-        "summary": "[V/VIP 초이스] 아메리카노 무료(R사이즈), [상시] 음료 사이즈 업",
+        "tier": "전등급",
+        "summary": "음료 사이즈 업",
         "all": [
           {
             "category": "상시혜택",
-            "tier": "VVIP",
-            "summary": "[V/VIP 초이스] 아메리카노 무료(R사이즈), [상시] 음료 사이즈 업"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP",
-            "summary": "[V/VIP 초이스] 아메리카노 무료(R사이즈), [상시] 음료 사이즈 업"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "GOLD",
+            "tier": "전등급",
             "summary": "음료 사이즈 업"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "일반",
-            "summary": "음료 사이즈 업"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VVIP",
-            "summary": "아메리카노 커피 무료 제공"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "아메리카노 커피 무료 제공"
           }
         ]
       },
@@ -2742,6 +2539,26 @@
     }
   },
   {
+    "brand": "대웅제약",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "모든 상품 30% 할인(최대 100,000원)",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "모든 상품 30% 할인(최대 100,000원)"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
     "brand": "더라운지",
     "category_group": "",
     "benefits": {
@@ -2765,12 +2582,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "전 세계 공항라운지 이용권 30% 할인",
+        "summary": "이용권 30% 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "전 세계 공항라운지 이용권 30% 할인"
+            "summary": "이용권 30% 할인"
           }
         ]
       },
@@ -2781,6 +2598,18 @@
     "brand": "더플레이스",
     "category_group": "푸드",
     "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "40% 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "40% 할인"
+          }
+        ]
+      },
       "LGU": {
         "category": "상시혜택",
         "tier": "VVIP/VIP/우수",
@@ -2793,7 +2622,6 @@
           }
         ]
       },
-      "SKT": null,
       "KT": null
     }
   },
@@ -2835,11 +2663,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능(100%, 10P 단위)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "VIP 찬스",
-            "summary": "30% 할인/적립"
           }
         ]
       },
@@ -2991,11 +2814,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 10P 단위)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "방문 포장 50% 할인/적립"
           }
         ]
       },
@@ -3014,12 +2832,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "[달.달.혜택] 방문 포장 50% 할인 (25,000원 이상 주문 시 / 최대 22,500원 할인) [생일혜택] 생일파티세트 25% 할인",
+        "summary": "[생일혜택] 생일파티세트 25% 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "[달.달.혜택] 방문 포장 50% 할인 (25,000원 이상 주문 시 / 최대 22,500원 할인) [생일혜택] 생일파티세트 25% 할인"
+            "summary": "[생일혜택] 생일파티세트 25% 할인"
           },
           {
             "category": "상시혜택",
@@ -3226,18 +3044,18 @@
     }
   },
   {
-    "brand": "땡겨요X파리바게뜨",
+    "brand": "땡겨요×두찜",
     "category_group": "",
     "benefits": {
       "SKT": {
-        "category": "VIP특화혜택",
-        "tier": "VIP",
-        "summary": "땡겨요×파리바게뜨 11,000원 할인 17,000원 이상 주문 시 사용 가능",
+        "category": "월간혜택",
+        "tier": "VIP 찬스",
+        "summary": "9,000원 할인",
         "all": [
           {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "땡겨요×파리바게뜨 11,000원 할인 17,000원 이상 주문 시 사용 가능"
+            "category": "월간혜택",
+            "tier": "VIP 찬스",
+            "summary": "9,000원 할인"
           }
         ]
       },
@@ -3283,11 +3101,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 10P 단위)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "1,000원당 300원 할인 또는 300P 적립"
           }
         ]
       },
@@ -3305,33 +3118,28 @@
       },
       "KT": {
         "category": "상시혜택",
-        "tier": "전등급",
-        "summary": "[달.달.혜택] 4천원 할인(1만원 이상 구매 시)",
+        "tier": "VVIP",
+        "summary": "1,000원당 150원 할인",
         "all": [
           {
             "category": "상시혜택",
-            "tier": "전등급",
-            "summary": "[달.달.혜택] 4천원 할인(1만원 이상 구매 시)"
-          },
-          {
-            "category": "상시혜택",
             "tier": "VVIP",
-            "summary": "[상시]1,000원당 150원 할인"
+            "summary": "1,000원당 150원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "VIP",
-            "summary": "[상시]1,000원당 150원 할인"
+            "summary": "1,000원당 150원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "GOLD",
-            "summary": "[상시]1,000원당 100원 할인"
+            "summary": "1,000원당 100원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "일반",
-            "summary": "[상시]1,000원당 100원 할인"
+            "summary": "1,000원당 100원 할인"
           }
         ]
       }
@@ -3445,13 +3253,13 @@
     "benefits": {
       "SKT": {
         "category": "월간혜택",
-        "tier": "VIP Only 찬스",
-        "summary": "새해 다이어리 4종 세트 추첨 이벤트",
+        "tier": "전체",
+        "summary": "올리브영 기프트 카드 추첨 이벤트",
         "all": [
           {
             "category": "월간혜택",
-            "tier": "VIP Only 찬스",
-            "summary": "새해 다이어리 4종 세트 추첨 이벤트"
+            "tier": "전체",
+            "summary": "올리브영 기프트 카드 추첨 이벤트"
           },
           {
             "category": "월간혜택",
@@ -3487,28 +3295,13 @@
       },
       "KT": {
         "category": "상시혜택",
-        "tier": "VVIP",
+        "tier": "전등급",
         "summary": "3천원 할인 쿠폰 제공",
         "all": [
           {
             "category": "상시혜택",
-            "tier": "VVIP",
+            "tier": "전등급",
             "summary": "3천원 할인 쿠폰 제공"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP",
-            "summary": "3천원 할인 쿠폰 제공"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "GOLD",
-            "summary": "2천원 할인 쿠폰 제공"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "일반",
-            "summary": "2천원 할인 쿠폰 제공"
           }
         ]
       },
@@ -3561,7 +3354,18 @@
           }
         ]
       },
-      "KT": null,
+      "KT": {
+        "category": "상시혜택",
+        "tier": "전등급",
+        "summary": "종일권 본인 40%, 동반 3인 30% 할인",
+        "all": [
+          {
+            "category": "상시혜택",
+            "tier": "전등급",
+            "summary": "종일권 본인 40%, 동반 3인 30% 할인"
+          }
+        ]
+      },
       "LGU": null
     }
   },
@@ -3621,12 +3425,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "최대 제주 60%,내륙 65%할인+네이버페이 3천원",
+        "summary": "최대 제주 60%, 내륙 65% 할인 + 제주 대여 시 네이버페이 포인트 10,000원",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "최대 제주 60%,내륙 65%할인+네이버페이 3천원"
+            "summary": "최대 제주 60%, 내륙 65% 할인 + 제주 대여 시 네이버페이 포인트 10,000원"
           }
         ]
       }
@@ -3708,15 +3512,10 @@
     "category_group": "",
     "benefits": {
       "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "상품 1개 이상 구매 시 50% 할인",
+        "category": "VIP특화혜택",
+        "tier": "VIP",
+        "summary": "(VIP PICK 횟수 미차감) 50,000원 이상 구매 시 5,000원 할인 롯데마트 제타 앱에서 사용 가능",
         "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "상품 1개 이상 구매 시 50% 할인"
-          },
           {
             "category": "VIP특화혜택",
             "tier": "VIP",
@@ -3732,28 +3531,6 @@
     "brand": "롯데면세점",
     "category_group": "",
     "benefits": {
-      "SKT": {
-        "category": "상시혜택",
-        "tier": "VIP/GOLD/SILVER",
-        "summary": "제휴쿠폰 최대 $56 증정(온라인) 최대 3만원 할인쿠폰 및 LDFPAY 1만 원 증정(오프라인)",
-        "all": [
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER",
-            "summary": "제휴쿠폰 최대 $56 증정(온라인) 최대 3만원 할인쿠폰 및 LDFPAY 1만 원 증정(오프라인)"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER",
-            "summary": "제휴쿠폰 최대 $56 증정(온라인) 최대 3만원 할인쿠폰 및 LDFPAY 1만 원 증정(오프라인)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "온라인 스페셜 쿠폰 $12+오프라인 LDF PAY 1만원 추가 증정"
-          }
-        ]
-      },
       "KT": {
         "category": "상시혜택",
         "tier": "VVIP",
@@ -3781,6 +3558,7 @@
           }
         ]
       },
+      "SKT": null,
       "LGU": null
     }
   },
@@ -3871,22 +3649,22 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "[상시]최대 5,000원 할인 [현장혜택] 매점 콤보 3,000원",
+        "summary": "[상시]최대 5천원 할인(본인 동반 4인) [현장혜택]매점콤보 3,000원 할인 [생일혜택]영화 1＋1 관람권",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "[상시]최대 5,000원 할인 [현장혜택] 매점 콤보 3,000원"
+            "summary": "[상시]최대 5천원 할인(본인 동반 4인) [현장혜택]매점콤보 3,000원 할인 [생일혜택]영화 1＋1 관람권"
           },
           {
             "category": "상시혜택",
             "tier": "VVIP",
-            "summary": "[VVIP초이스]영화예매 무료 [VVIP 생일혜택]영화쿠폰 2매 or 영화쿠폰 1매 싱글콤보 1매"
+            "summary": "[VVIP생일] 영화쿠폰 2매 or 영화쿠폰 1매＋싱글콤보 1매 [V/VIP초이스]영화예매 무료 or 1＋1 관람권"
           },
           {
             "category": "상시혜택",
             "tier": "VIP",
-            "summary": "[VIP초이스]영화예매 무료 [VIP 생일혜택]영화 1＋1 관람권"
+            "summary": "[V/VIP초이스]영화예매 무료 or 1＋1 관람권"
           },
           {
             "category": "VIP특화혜택",
@@ -3896,12 +3674,12 @@
           {
             "category": "VIP특화혜택",
             "tier": "VVIP",
-            "summary": "무료영화 예매(2D 일반)"
+            "summary": "영화 무료 or 1＋1 관람권"
           },
           {
             "category": "VIP특화혜택",
             "tier": "VIP",
-            "summary": "무료영화 예매(2D 일반)"
+            "summary": "영화 무료 or 1＋1 관람권"
           }
         ]
       },
@@ -3995,12 +3773,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "본인 30% 및 동반3인 30% 할인",
+        "summary": "본인 및 동반1인 40% 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "본인 30% 및 동반3인 30% 할인"
+            "summary": "본인 및 동반1인 40% 할인"
           }
         ]
       }
@@ -4052,12 +3830,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "본인 47%＋동반 3인 30% 할인",
+        "summary": "본인 45% 및 동반 3인 30% 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "본인 47%＋동반 3인 30% 할인"
+            "summary": "본인 45% 및 동반 3인 30% 할인"
           }
         ]
       }
@@ -4317,16 +4095,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용 가능(100%, 1P단위)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "VIP 찬스",
-            "summary": "30% 할인"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "50% 할인(주문 금액 100,000원 한도)"
           }
         ]
       },
@@ -4542,18 +4310,6 @@
     "brand": "모던하우스",
     "category_group": "생활/편의",
     "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "장바구니 20% 할인+상품 30% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "장바구니 20% 할인+상품 30% 할인"
-          }
-        ]
-      },
       "LGU": {
         "category": "상시혜택",
         "tier": "VVIP/VIP/우수",
@@ -4577,7 +4333,8 @@
             "summary": "상품 20% 할인 쿠폰 1매 (가구/기할인/디즈니 제외)＋장바구니 10% 할인 쿠폰 1매 (3만원 이상 구매 시, 최대 1만원 할인)"
           }
         ]
-      }
+      },
+      "SKT": null
     }
   },
   {
@@ -4654,66 +4411,6 @@
         ]
       },
       "KT": null
-    }
-  },
-  {
-    "brand": "뮤지컬 겨울왕국",
-    "category_group": "",
-    "benefits": {
-      "KT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "최대 20% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "최대 20% 할인"
-          }
-        ]
-      },
-      "SKT": null,
-      "LGU": null
-    }
-  },
-  {
-    "brand": "뮤지컬 두 도시 이야기",
-    "category_group": "",
-    "benefits": {
-      "KT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "최대 30% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "최대 30% 할인"
-          }
-        ]
-      },
-      "SKT": null,
-      "LGU": null
-    }
-  },
-  {
-    "brand": "뮤지컬 캣츠 내한공연 - 대구",
-    "category_group": "",
-    "benefits": {
-      "KT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "전석 20% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "전석 20% 할인"
-          }
-        ]
-      },
-      "SKT": null,
-      "LGU": null
     }
   },
   {
@@ -5156,46 +4853,6 @@
     }
   },
   {
-    "brand": "배달의민족X노랑통닭",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "VIP특화혜택",
-        "tier": "VIP",
-        "summary": "배달의민족X노랑통닭 10,000 원 할인 19,000원 이상 주문 시 사용 가능",
-        "all": [
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "배달의민족X노랑통닭 10,000 원 할인 19,000원 이상 주문 시 사용 가능"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
-    "brand": "배달의민족×60계치킨",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "VIP 찬스",
-        "summary": "6,000원 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "VIP 찬스",
-            "summary": "6,000원 할인"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "배스킨라빈스",
     "category_group": "푸드",
     "benefits": {
@@ -5233,11 +4890,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "포인트 사용 가능(100%, 10P 단위)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "쿼터 7,000원 할인 쿼터 구매 시 사용 가능"
           }
         ]
       },
@@ -5325,11 +4977,6 @@
             "category": "월간혜택",
             "tier": "전체",
             "summary": "아이스크림 1+1"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "VIP Only 찬스",
-            "summary": "아메리카노(R) 1잔 1,000원에 드림"
           }
         ]
       },
@@ -5371,26 +5018,6 @@
       },
       "SKT": null,
       "KT": null
-    }
-  },
-  {
-    "brand": "버거킹",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "와퍼 단품 40% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "와퍼 단품 40% 할인"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
     }
   },
   {
@@ -5557,7 +5184,7 @@
           {
             "category": "VIP특화혜택",
             "tier": "VIP",
-            "summary": "온라인 도서문화상품권 5만 원권 2장 7% 할인"
+            "summary": "온라인 도서문화상품권 50,000원 권 2장 7% 할인"
           }
         ]
       },
@@ -5629,31 +5256,11 @@
           {
             "category": "VIP특화혜택",
             "tier": "VVIP",
-            "summary": "블루보틀 인기 굿즈 추첨 제공"
+            "summary": "블루보틀과의 특별한 여정 (한정제공)"
           }
         ]
       },
       "SKT": null,
-      "LGU": null
-    }
-  },
-  {
-    "brand": "비발디파크",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "리프트/스노위랜드 최대 40% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "리프트/스노위랜드 최대 40% 할인"
-          }
-        ]
-      },
-      "KT": null,
       "LGU": null
     }
   },
@@ -5839,26 +5446,6 @@
     }
   },
   {
-    "brand": "빽다방",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "아메리카노(HOT) 700원에 드림",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "아메리카노(HOT) 700원에 드림"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "뽀로로아쿠아빌리지",
     "category_group": "엑티비티",
     "benefits": {
@@ -6012,6 +5599,36 @@
       },
       "SKT": null,
       "KT": null
+    }
+  },
+  {
+    "brand": "상상스케치",
+    "category_group": "",
+    "benefits": {
+      "KT": {
+        "category": "상시혜택",
+        "tier": "전등급",
+        "summary": "[상시] 어린이 라이트 이용권 3천원 할인/ 어린이 스탠다드 이용권 최대 6천원 할인",
+        "all": [
+          {
+            "category": "상시혜택",
+            "tier": "전등급",
+            "summary": "[상시] 어린이 라이트 이용권 3천원 할인/ 어린이 스탠다드 이용권 최대 6천원 할인"
+          },
+          {
+            "category": "상시혜택",
+            "tier": "VVIP",
+            "summary": "[VIP초이스] 어린이 라이트 이용권 7천원 할인/ 어린이 스탠다드 이용권 최대 1만원 할인"
+          },
+          {
+            "category": "상시혜택",
+            "tier": "VIP",
+            "summary": "[VIP초이스] 어린이 라이트 이용권 7천원 할인/ 어린이 스탠다드 이용권 최대 1만원 할인"
+          }
+        ]
+      },
+      "SKT": null,
+      "LGU": null
     }
   },
   {
@@ -6406,12 +6023,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "[달.달.혜택] 쇼핑라운지 연말 기획전 상품 5천원 할인(멤버십혜택가 3만원 이상 상품 구매 시) [상시]멤버십 전용 특가 혜택 제공",
+        "summary": "멤버십 전용 특가 혜택 제공",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "[달.달.혜택] 쇼핑라운지 연말 기획전 상품 5천원 할인(멤버십혜택가 3만원 이상 상품 구매 시) [상시]멤버십 전용 특가 혜택 제공"
+            "summary": "멤버십 전용 특가 혜택 제공"
           }
         ]
       },
@@ -6443,18 +6060,6 @@
     "brand": "쉐이크쉑",
     "category_group": "",
     "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "VIP 찬스",
-        "summary": "20% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "VIP 찬스",
-            "summary": "20% 할인"
-          }
-        ]
-      },
       "LGU": {
         "category": "VIP특화혜택",
         "tier": "VVIP/VIP",
@@ -6467,6 +6072,7 @@
           }
         ]
       },
+      "SKT": null,
       "KT": null
     }
   },
@@ -6701,27 +6307,22 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "[달.달.혜택] 아메리카노 1＋1 [상시]사이즈업",
+        "summary": "[상시] 사이즈업",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "[달.달.혜택] 아메리카노 1＋1 [상시]사이즈업"
+            "summary": "[상시] 사이즈업"
           },
           {
             "category": "상시혜택",
             "tier": "VVIP",
-            "summary": "[VVIP생일] 생일 조각케이크＋아메리카노 2잔 무료 [V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인"
+            "summary": "[V/VIP 초이스] 아메리카노 무료 또는 4,000원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "VIP",
-            "summary": "[V/VIP 초이스] 아메리카노 Short 무료 또는 4,000원 할인"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VVIP",
-            "summary": "생일 조각케이크＋음료 2잔 무료(생일 당월 한정)"
+            "summary": "[V/VIP 초이스] 아메리카노 무료 또는 4,000원 할인"
           },
           {
             "category": "VIP특화혜택",
@@ -6787,26 +6388,6 @@
       },
       "SKT": null,
       "KT": null
-    }
-  },
-  {
-    "brand": "스플라스 리솜",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "스파&amp;워터파크 종일권 40%할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "스파&amp;워터파크 종일권 40%할인"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
     }
   },
   {
@@ -7086,6 +6667,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 1P 단위)"
+          },
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "(VIP PICK 횟수 미차감) 온/오프라인 쇼핑지원금+면세포인트 지급 19,000원 이상 주문 시 사용 가능"
           }
         ]
       },
@@ -7374,11 +6960,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "① 모든 제품 10% 할인(3만 원 이상 구매 시 최대 5만 원 할인) ② 리필 제품 15% 할인(1만 원 이상 구매 시 최대 1만 원 할인)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "최대 25,000원 할인"
           }
         ]
       },
@@ -7427,26 +7008,6 @@
     }
   },
   {
-    "brand": "아모레몰",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "VIP 찬스",
-        "summary": "10,000원 이상 구매 시 4,000원 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "VIP 찬스",
-            "summary": "10,000원 이상 구매 시 4,000원 할인"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "아웃백 스테이크하우스",
     "category_group": "",
     "benefits": {
@@ -7484,11 +7045,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 10p 단위)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "25% 할인/적립"
           }
         ]
       },
@@ -7526,6 +7082,18 @@
     "brand": "아워홈몰",
     "category_group": "쇼핑",
     "benefits": {
+      "SKT": {
+        "category": "VIP특화혜택",
+        "tier": "VIP",
+        "summary": "(VIP PICK 횟수 미차감) 50,000원 이상 구매 시 20,000원 할인+무료 배송 아워홈몰에서 사용 가능",
+        "all": [
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "(VIP PICK 횟수 미차감) 50,000원 이상 구매 시 20,000원 할인+무료 배송 아워홈몰에서 사용 가능"
+          }
+        ]
+      },
       "LGU": {
         "category": "상시혜택",
         "tier": "VVIP/VIP/우수",
@@ -7538,7 +7106,6 @@
           }
         ]
       },
-      "SKT": null,
       "KT": null
     }
   },
@@ -7546,18 +7113,6 @@
     "brand": "아이디어스",
     "category_group": "",
     "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "5,000원 할인+멤버십 연간 이용권 제공",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "5,000원 할인+멤버십 연간 이용권 제공"
-          }
-        ]
-      },
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
@@ -7570,6 +7125,7 @@
           }
         ]
       },
+      "SKT": null,
       "LGU": null
     }
   },
@@ -7591,26 +7147,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "20% 할인"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
-    "brand": "아이콘 골프택배",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "VIP특화혜택",
-        "tier": "VIP",
-        "summary": "(VIP PICK 횟수 미차감) 편도 5,000원 / 왕복 5,000원 할인",
-        "all": [
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "(VIP PICK 횟수 미차감) 편도 5,000원 / 왕복 5,000원 할인"
           }
         ]
       },
@@ -7931,12 +7467,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "[상시]온라인 전강좌 5% 할인 [AICE 자격증] 온라인 과정 15% 할인",
+        "summary": "온라인 전강좌 5% 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "[상시]온라인 전강좌 5% 할인 [AICE 자격증] 온라인 과정 15% 할인"
+            "summary": "온라인 전강좌 5% 할인"
           }
         ]
       },
@@ -7980,12 +7516,12 @@
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "[상시혜택] 본인 40% 및 동반 3인 40% 할인 [생일혜택] 이용권 50% 할인",
+        "summary": "[상시혜택] 본인 50% 할인 및 동반 3인 30% 할인 [생일혜택] 이용권 50% 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "[상시혜택] 본인 40% 및 동반 3인 40% 할인 [생일혜택] 이용권 50% 할인"
+            "summary": "[상시혜택] 본인 50% 할인 및 동반 3인 30% 할인 [생일혜택] 이용권 50% 할인"
           }
         ]
       }
@@ -8304,26 +7840,6 @@
     }
   },
   {
-    "brand": "역전우동",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "꼬치어묵우동 3,500원에 드림",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "꼬치어묵우동 3,500원에 드림"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "열린베이커리",
     "category_group": "",
     "benefits": {
@@ -8421,6 +7937,26 @@
           }
         ]
       },
+      "LGU": null
+    }
+  },
+  {
+    "brand": "오붓(obud)",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "웰니스 패스 30% 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "웰니스 패스 30% 할인"
+          }
+        ]
+      },
+      "KT": null,
       "LGU": null
     }
   },
@@ -8662,18 +8198,18 @@
     }
   },
   {
-    "brand": "요기요x노모어피자",
+    "brand": "요기요×빽보이피자",
     "category_group": "",
     "benefits": {
       "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "10,000원 할인",
+        "category": "VIP특화혜택",
+        "tier": "VIP",
+        "summary": "요기요×빽보이피자 배달/포장 주문 시 10,000원 할인 20,000원 이상 주문 시 사용 가능(주류 및 배달비 제외)",
         "all": [
           {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "10,000원 할인"
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "요기요×빽보이피자 배달/포장 주문 시 10,000원 할인 20,000원 이상 주문 시 사용 가능(주류 및 배달비 제외)"
           }
         ]
       },
@@ -8946,7 +8482,7 @@
           {
             "category": "VIP특화혜택",
             "tier": "VIP",
-            "summary": "게임 카테고리 50% 할인 쿠폰(최대 1만 원)"
+            "summary": "게임 카테고리 50% 할인 쿠폰(최대 10,000원)"
           }
         ]
       },
@@ -9022,23 +8558,18 @@
     }
   },
   {
-    "brand": "위미트",
+    "brand": "웰리힐리파크",
     "category_group": "",
     "benefits": {
       "SKT": {
-        "category": "상시혜택",
-        "tier": "VIP/GOLD/SILVER",
-        "summary": "모든 상품 25% 할인",
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "리프트/장비 렌탈/눈썰매 최대 40% 할인",
         "all": [
           {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER",
-            "summary": "모든 상품 25% 할인"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER",
-            "summary": "모든 상품 25% 할인"
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "리프트/장비 렌탈/눈썰매 최대 40% 할인"
           }
         ]
       },
@@ -9228,6 +8759,37 @@
     }
   },
   {
+    "brand": "유어버스데이",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "VIP특화혜택",
+        "tier": "VIP",
+        "summary": "(VIP PICK 횟수 미차감) ‘꽃다발+케이크’ 세트 50% 할인",
+        "all": [
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "(VIP PICK 횟수 미차감) ‘꽃다발+케이크’ 세트 50% 할인"
+          }
+        ]
+      },
+      "KT": {
+        "category": "상시혜택",
+        "tier": "전등급",
+        "summary": "15% 할인 (최대 1만원)",
+        "all": [
+          {
+            "category": "상시혜택",
+            "tier": "전등급",
+            "summary": "15% 할인 (최대 1만원)"
+          }
+        ]
+      },
+      "LGU": null
+    }
+  },
+  {
     "brand": "이니스프리",
     "category_group": "",
     "benefits": {
@@ -9332,6 +8894,11 @@
             "category": "상시혜택",
             "tier": "GOLD/SILVER",
             "summary": "3% 적립 (구매한도 및 횟수 제한은 유의 사항 참고)"
+          },
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "100,000원 이상 결제 시 7,000원 할인"
           }
         ]
       },
@@ -9438,6 +9005,26 @@
     }
   },
   {
+    "brand": "이지듀",
+    "category_group": "",
+    "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "모든 상품 50% 할인(최대 100,000원)",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "모든 상품 50% 할인(최대 100,000원)"
+          }
+        ]
+      },
+      "KT": null,
+      "LGU": null
+    }
+  },
+  {
     "brand": "인천공항 고메브릿지 푸드코트",
     "category_group": "푸드",
     "benefits": {
@@ -9511,23 +9098,6 @@
     "brand": "자란다",
     "category_group": "교육",
     "benefits": {
-      "SKT": {
-        "category": "상시혜택",
-        "tier": "VIP/GOLD/SILVER",
-        "summary": "① 아이 기질 분석 50% 할인 ② 신규가입 시 돌봄 서비스 5,000원 할인 포인트 제공",
-        "all": [
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER",
-            "summary": "① 아이 기질 분석 50% 할인 ② 신규가입 시 돌봄 서비스 5,000원 할인 포인트 제공"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP/GOLD/SILVER",
-            "summary": "① 아이 기질 분석 50% 할인 ② 신규가입 시 돌봄 서비스 5,000원 할인 포인트 제공"
-          }
-        ]
-      },
       "LGU": {
         "category": "상시혜택",
         "tier": "VVIP/VIP/우수",
@@ -9540,6 +9110,7 @@
           }
         ]
       },
+      "SKT": null,
       "KT": null
     }
   },
@@ -9561,35 +9132,10 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "전 메뉴 10% 할인(최대 2천 원 할인)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "인기 스무디 3종(정가 5,900원) 1+1 (교차증정 가능)"
           }
         ]
       },
       "KT": null,
-      "LGU": null
-    }
-  },
-  {
-    "brand": "전시 이상한 나라의 앨리스:크리스티나 마키바",
-    "category_group": "",
-    "benefits": {
-      "KT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "입장권 1인 50% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "입장권 1인 50% 할인"
-          }
-        ]
-      },
-      "SKT": null,
       "LGU": null
     }
   },
@@ -9876,26 +9422,6 @@
     }
   },
   {
-    "brand": "중앙일보",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "더중앙플러스 2개월 무료 이용권",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "더중앙플러스 2개월 무료 이용권"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "지니 (genie)",
     "category_group": "",
     "benefits": {
@@ -10001,28 +9527,13 @@
     "benefits": {
       "KT": {
         "category": "상시혜택",
-        "tier": "VVIP",
-        "summary": "[V/VIP초이스] 차방정 플러스 멤버십 2개월 무료(주유/세차/주차 1만원 할인)",
+        "tier": "전등급",
+        "summary": "차방정 플러스 멤버십 1개월 100원 이용권 (주유/세차/주차 1만원 할인)",
         "all": [
           {
             "category": "상시혜택",
-            "tier": "VVIP",
-            "summary": "[V/VIP초이스] 차방정 플러스 멤버십 2개월 무료(주유/세차/주차 1만원 할인)"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP",
-            "summary": "[V/VIP초이스] 차방정 플러스 멤버십 2개월 무료(주유/세차/주차 1만원 할인) [VIP 생일혜택] 차방정 플러스 멤버십 2개월 무료(주유/세차/주차 1만원 할인)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VVIP",
-            "summary": "플러스 멤버십 2개월 무료(주유/세차/주차 1만원 할인)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "플러스 멤버십 2개월 무료(주유/세차/주차 1만원 할인)"
+            "tier": "전등급",
+            "summary": "차방정 플러스 멤버십 1개월 100원 이용권 (주유/세차/주차 1만원 할인)"
           }
         ]
       },
@@ -10031,18 +9542,18 @@
     }
   },
   {
-    "brand": "착한소비×교아당",
+    "brand": "착한소비×떡찌니",
     "category_group": "",
     "benefits": {
       "SKT": {
         "category": "월간혜택",
         "tier": "전체",
-        "summary": "50% 할인",
+        "summary": "최대 50% 할인",
         "all": [
           {
             "category": "월간혜택",
             "tier": "전체",
-            "summary": "50% 할인"
+            "summary": "최대 50% 할인"
           }
         ]
       },
@@ -10079,6 +9590,46 @@
         ]
       },
       "SKT": null
+    }
+  },
+  {
+    "brand": "챔피언 키즈카페",
+    "category_group": "",
+    "benefits": {
+      "KT": {
+        "category": "상시혜택",
+        "tier": "전등급",
+        "summary": "[상시] 라이트 이용권 3,000원 할인 / 스탠다드 이용권 최대 6,000원 할인",
+        "all": [
+          {
+            "category": "상시혜택",
+            "tier": "전등급",
+            "summary": "[상시] 라이트 이용권 3,000원 할인 / 스탠다드 이용권 최대 6,000원 할인"
+          },
+          {
+            "category": "상시혜택",
+            "tier": "VVIP",
+            "summary": "[VIP초이스] 라이트 이용권 7,000원 할인 / 스탠다드 이용권 최대 10,000원 할인"
+          },
+          {
+            "category": "상시혜택",
+            "tier": "VIP",
+            "summary": "[VIP초이스] 라이트 이용권 7,000원 할인 / 스탠다드 이용권 최대 10,000원 할인"
+          },
+          {
+            "category": "VIP특화혜택",
+            "tier": "VVIP",
+            "summary": "키즈카페(챔피언,플레이타임 등) 어린이 이용권 최대 1만 1천원 할인"
+          },
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "키즈카페(챔피언,플레이타임 등) 어린이 이용권 최대 1만 1천원 할인"
+          }
+        ]
+      },
+      "SKT": null,
+      "LGU": null
     }
   },
   {
@@ -10127,43 +9678,19 @@
           }
         ]
       },
-      "SKT": null,
-      "KT": null
-    }
-  },
-  {
-    "brand": "청연(구.청소연구소)",
-    "category_group": "",
-    "benefits": {
       "KT": {
         "category": "상시혜택",
-        "tier": "VVIP",
-        "summary": "5천원 할인(1회) / 2천원 할인(정기) / 이사, 입주청소 10% 할인",
+        "tier": "전등급",
+        "summary": "5천원 할인 쿠폰(1회) / 2천원 할인 쿠폰(정기) / 이사, 입주청소 10% 할인 쿠폰",
         "all": [
           {
             "category": "상시혜택",
-            "tier": "VVIP",
-            "summary": "5천원 할인(1회) / 2천원 할인(정기) / 이사, 입주청소 10% 할인"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP",
-            "summary": "5천원 할인(1회) / 2천원 할인(정기) / 이사, 입주청소 10% 할인"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "GOLD",
-            "summary": "3천원 할인(1회)/ 이사, 입주청소 10% 할인"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "일반",
-            "summary": "3천원 할인(1회)/ 이사, 입주청소 10% 할인"
+            "tier": "전등급",
+            "summary": "5천원 할인 쿠폰(1회) / 2천원 할인 쿠폰(정기) / 이사, 입주청소 10% 할인 쿠폰"
           }
         ]
       },
-      "SKT": null,
-      "LGU": null
+      "SKT": null
     }
   },
   {
@@ -10480,7 +10007,7 @@
           {
             "category": "VIP특화혜택",
             "tier": "VIP",
-            "summary": "컬쳐랜드 상품권 5만 원권 2장 7% 할인"
+            "summary": "컬쳐랜드 상품권 50,000원 권 2장 7% 할인"
           }
         ]
       },
@@ -10952,18 +10479,13 @@
     "benefits": {
       "SKT": {
         "category": "월간혜택",
-        "tier": "전체",
-        "summary": "10,000원 이상 구매 시 35% 할인",
+        "tier": "VIP Only 찬스",
+        "summary": "시즌 음료 40% 할인(5종 중 택1)",
         "all": [
           {
             "category": "월간혜택",
-            "tier": "전체",
-            "summary": "10,000원 이상 구매 시 35% 할인"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "7,000원 할인 15,000원 이상 구매 시 사용 가능"
+            "tier": "VIP Only 찬스",
+            "summary": "시즌 음료 40% 할인(5종 중 택1)"
           }
         ]
       },
@@ -11319,26 +10841,6 @@
     }
   },
   {
-    "brand": "파라다이스 스파 도고",
-    "category_group": "",
-    "benefits": {
-      "SKT": {
-        "category": "월간혜택",
-        "tier": "전체",
-        "summary": "스파 주중/주말 입장료 50% 할인",
-        "all": [
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "스파 주중/주말 입장료 50% 할인"
-          }
-        ]
-      },
-      "KT": null,
-      "LGU": null
-    }
-  },
-  {
     "brand": "파라다이스스파도고",
     "category_group": "",
     "benefits": {
@@ -11454,8 +10956,8 @@
           },
           {
             "category": "월간혜택",
-            "tier": "VIP 찬스",
-            "summary": "크리스마스 기획전 20% 할인"
+            "tier": "전체",
+            "summary": "1,000원당 200원 할인 또는 200P 적립"
           }
         ]
       },
@@ -11473,33 +10975,28 @@
       },
       "KT": {
         "category": "상시혜택",
-        "tier": "전등급",
-        "summary": "[달.달.혜택] 4천원 할인(1만원 이상 구매 시)",
+        "tier": "VVIP",
+        "summary": "1,000원당 100원 할인",
         "all": [
           {
             "category": "상시혜택",
-            "tier": "전등급",
-            "summary": "[달.달.혜택] 4천원 할인(1만원 이상 구매 시)"
-          },
-          {
-            "category": "상시혜택",
             "tier": "VVIP",
-            "summary": "[상시]1,000원당 100원 할인"
+            "summary": "1,000원당 100원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "VIP",
-            "summary": "[상시]1,000원당 100원 할인"
+            "summary": "1,000원당 100원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "GOLD",
-            "summary": "[상시]1,000원당 50원 할인"
+            "summary": "1,000원당 50원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "일반",
-            "summary": "[상시]1,000원당 50원 할인"
+            "summary": "1,000원당 50원 할인"
           }
         ]
       }
@@ -11615,11 +11112,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용 가능(100%, 10P 단위)"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "10,000원 이상 구매 시 40% 할인"
           }
         ]
       },
@@ -11906,6 +11398,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "시그니처 커피 4종 구매 시 포인트 사용가능(100%, 10P 단위)"
+          },
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "시즌 음료 3종 50% 할인(최대 2잔) 혜택 음료 : 설향 딸기 아이스크림 라떼(S/G), 자스민폼 딸기 라떼(S/G), 룽고(S/G) 중 택1"
           }
         ]
       },
@@ -11951,6 +11448,16 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "5,000원 할인(3만 원 이상 구매 시)"
+          },
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "(VIP PICK 횟수 미차감) 8,000원 할인 30,000원 이상 구매 시 사용 가능"
+          },
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "(VIP PICK 횟수 미차감) 선물 세트 25% 할인 50,000원 이상 구매 시 사용 가능(최대 50,000원 할인)"
           }
         ]
       },
@@ -12026,43 +11533,28 @@
     }
   },
   {
-    "brand": "플레이타임(키즈카페)",
+    "brand": "플레이타임 키즈카페",
     "category_group": "",
     "benefits": {
       "KT": {
         "category": "상시혜택",
         "tier": "전등급",
-        "summary": "[상시] 어린이 이용권 3천원 할인",
+        "summary": "[상시] 라이트 이용권 3,000원 할인 / 스탠다드 이용권 5,000원 할인",
         "all": [
           {
             "category": "상시혜택",
             "tier": "전등급",
-            "summary": "[상시] 어린이 이용권 3천원 할인"
+            "summary": "[상시] 라이트 이용권 3,000원 할인 / 스탠다드 이용권 5,000원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "VVIP",
-            "summary": "[VVIP초이스] 어린이 평일 이용권 무료(1인)"
+            "summary": "[VIP초이스] 라이트 이용권 7,000원 할인 / 스탠다드 이용권 9,000원 할인"
           },
           {
             "category": "상시혜택",
             "tier": "VIP",
-            "summary": "[VIP초이스] 어린이 평일 7천원 할인(1인)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VVIP",
-            "summary": "어린이 평일 이용권 무료(1인)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VVIP",
-            "summary": "어린이 평일 이용권 7천원 할인 (1인)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "어린이 평일 이용권 7천원 할인 (1인)"
+            "summary": "[VIP초이스] 라이트 이용권 7,000원 할인 / 스탠다드 이용권 9,000원 할인"
           }
         ]
       },
@@ -12154,11 +11646,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER/LITE",
             "summary": "포인트 사용가능 (100%, 10P 단위)"
-          },
-          {
-            "category": "VIP특화혜택",
-            "tier": "VIP",
-            "summary": "크래프티드 플래츠 세트 10,000원에 드림 또는 파스타 무료(리치 치즈, 상하이 쉬림프, 알프레도 베이컨 크림 파스타 중 택 1) 크래프티드 플래츠 세트: 트리플 치즈 또는 치즈 페페로니 플래츠(1인 피자)+리치 치즈 파스타+콜라 245ml+생피클(M)+핫소스(정가 23,700원, 플래츠 2종 중 택1)"
           }
         ]
       },
@@ -12307,6 +11794,11 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "10% 할인(3만 원 이상 구매 시 최대 5천 원 할인)"
+          },
+          {
+            "category": "VIP특화혜택",
+            "tier": "VIP",
+            "summary": "(VIP PICK 횟수 미차감) 15% 할인(최대 7,000원 할인) 30,000원 이상 주문 시 사용가능"
           }
         ]
       },
@@ -12365,6 +11857,18 @@
     "brand": "한화리조트",
     "category_group": "",
     "benefits": {
+      "SKT": {
+        "category": "월간혜택",
+        "tier": "전체",
+        "summary": "모든 지역 최대 46% 할인",
+        "all": [
+          {
+            "category": "월간혜택",
+            "tier": "전체",
+            "summary": "모든 지역 최대 46% 할인"
+          }
+        ]
+      },
       "KT": {
         "category": "상시혜택",
         "tier": "VVIP",
@@ -12382,7 +11886,6 @@
           }
         ]
       },
-      "SKT": null,
       "LGU": null
     }
   },
@@ -12405,22 +11908,17 @@
       "KT": {
         "category": "상시혜택",
         "tier": "VVIP",
-        "summary": "[VVIP 초이스] 커피 2잔＋휘낭시에 2개 세트 무료",
+        "summary": "[VVIP 초이스] 아메리카노 2잔, 휘낭시에 2개 세트 무료",
         "all": [
           {
             "category": "상시혜택",
             "tier": "VVIP",
-            "summary": "[VVIP 초이스] 커피 2잔＋휘낭시에 2개 세트 무료"
-          },
-          {
-            "category": "상시혜택",
-            "tier": "VIP",
-            "summary": "[생일] 바닐라 딜라이트(R) 1잔(생일 당월 한정)"
+            "summary": "[VVIP 초이스] 아메리카노 2잔, 휘낭시에 2개 세트 무료"
           },
           {
             "category": "VIP특화혜택",
             "tier": "VVIP",
-            "summary": "카페아메리카노(R) 2잔 ＋ 휘낭시에 2개 세트 무료"
+            "summary": "아메리카노 2잔 ＋ 휘낭시에 2개 세트 무료"
           }
         ]
       },
@@ -12597,11 +12095,6 @@
             "category": "상시혜택",
             "tier": "VIP/GOLD/SILVER",
             "summary": "모든 제품 20% 할인"
-          },
-          {
-            "category": "월간혜택",
-            "tier": "전체",
-            "summary": "최대 30,000원 할인"
           }
         ]
       },
